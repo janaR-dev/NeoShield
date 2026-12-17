@@ -1,0 +1,25 @@
+# Database and runtime files
+database/*.sqlite3
+database/*.sqlite3-shm
+database/*.sqlite3-wal
+backend/storage/*.log
+
+# Python
+ai/.venv/
+ai/__pycache__/
+ai/**/__pycache__/
+ai/models/*.pkl
+
+# Node / Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tool state
+.freebuff/
