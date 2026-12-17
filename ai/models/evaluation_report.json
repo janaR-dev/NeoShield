@@ -1,0 +1,147 @@
+{
+  "dataset": {
+    "path": "ai\\data\\synthetic_weekly_surveillance.csv",
+    "rows": 312,
+    "labelled_outbreak_weeks": 25,
+    "validation": {
+      "rows": 312,
+      "duplicate_weeks": 0,
+      "missing_values": {
+        "week_start": 0,
+        "positive_cultures": 0,
+        "alerts": 0,
+        "surveillance_events": 0,
+        "patient_days": 11,
+        "central_line_days": 11,
+        "rate_per_1000": 11,
+        "outbreak_label": 0,
+        "data_source": 0
+      },
+      "negative_values": 0,
+      "weeks_without_denominator": 11,
+      "passed": true
+    }
+  },
+  "rolling_origin": {
+    "folds": [
+      {
+        "fold": 1,
+        "train_rows": 156,
+        "test_rows": 26,
+        "test_from": "2023-12-14",
+        "test_to": "2024-06-06",
+        "labelled_weeks": 0,
+        "flagged_weeks": 2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "auc": null,
+        "note": "no labelled outbreak week in this test block"
+      },
+      {
+        "fold": 2,
+        "train_rows": 182,
+        "test_rows": 26,
+        "test_from": "2024-06-13",
+        "test_to": "2024-12-05",
+        "labelled_weeks": 0,
+        "flagged_weeks": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "auc": null,
+        "note": "no labelled outbreak week in this test block"
+      },
+      {
+        "fold": 3,
+        "train_rows": 208,
+        "test_rows": 26,
+        "test_from": "2024-12-12",
+        "test_to": "2025-06-05",
+        "labelled_weeks": 1,
+        "flagged_weeks": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "auc": 0.32,
+        "note": null
+      },
+      {
+        "fold": 4,
+        "train_rows": 234,
+        "test_rows": 26,
+        "test_from": "2025-06-12",
+        "test_to": "2025-12-04",
+        "labelled_weeks": 0,
+        "flagged_weeks": 2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "auc": null,
+        "note": "no labelled outbreak week in this test block"
+      },
+      {
+        "fold": 5,
+        "train_rows": 260,
+        "test_rows": 26,
+        "test_from": "2025-12-11",
+        "test_to": "2026-06-04",
+        "labelled_weeks": 3,
+        "flagged_weeks": 3,
+        "precision": 0.667,
+        "recall": 0.667,
+        "f1": 0.667,
+        "auc": 0.971,
+        "note": null
+      },
+      {
+        "fold": 6,
+        "train_rows": 286,
+        "test_rows": 26,
+        "test_from": "2026-06-11",
+        "test_to": "2026-12-03",
+        "labelled_weeks": 8,
+        "flagged_weeks": 12,
+        "precision": 0.667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "auc": 0.931,
+        "note": null
+      }
+    ],
+    "folds_with_labelled_weeks": 3,
+    "mean_f1": 0.489,
+    "mean_auc": 0.741
+  },
+  "contamination_sweep": [
+    {
+      "contamination": 0.05,
+      "flagged_weeks": 14,
+      "precision": 0.643,
+      "recall": 0.818,
+      "f1": 0.72
+    },
+    {
+      "contamination": 0.07,
+      "flagged_weeks": 16,
+      "precision": 0.562,
+      "recall": 0.818,
+      "f1": 0.667
+    },
+    {
+      "contamination": 0.1,
+      "flagged_weeks": 21,
+      "precision": 0.429,
+      "recall": 0.818,
+      "f1": 0.562
+    },
+    {
+      "contamination": 0.14,
+      "flagged_weeks": 27,
+      "precision": 0.407,
+      "recall": 1.0,
+      "f1": 0.579
+    }
+  ],
+  "note": "Synthetic labels only. Not clinical validation."
+}

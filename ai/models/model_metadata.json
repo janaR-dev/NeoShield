@@ -1,0 +1,63 @@
+{
+  "version": "isolation-forest-202612101131",
+  "trained_at": "2026-12-10T11:31:05+00:00",
+  "algorithm": "Isolation Forest (NumPy implementation, ai/iforest.py)",
+  "metrics": {
+    "rows_total": 312,
+    "rows_train": 234,
+    "rows_test": 78,
+    "contamination": 0.07,
+    "features": [
+      "positive_cultures",
+      "alerts",
+      "surveillance_events",
+      "patient_days",
+      "central_line_days",
+      "rate_per_1000",
+      "roll_mean_4",
+      "roll_std_4",
+      "deviation_z",
+      "week_over_week_change",
+      "alerts_per_100_patient_days"
+    ],
+    "precision": 0.562,
+    "recall": 0.818,
+    "f1": 0.667,
+    "flagged_weeks_test": 16,
+    "labelled_outbreak_weeks_test": 11,
+    "mean_score_flagged": 0.664,
+    "mean_score_clear": 0.245,
+    "validation": {
+      "rows": 312,
+      "duplicate_weeks": 0,
+      "missing_values": {
+        "week_start": 0,
+        "positive_cultures": 0,
+        "alerts": 0,
+        "surveillance_events": 0,
+        "patient_days": 11,
+        "central_line_days": 11,
+        "rate_per_1000": 11,
+        "outbreak_label": 0,
+        "data_source": 0
+      },
+      "negative_values": 0,
+      "weeks_without_denominator": 11,
+      "passed": true
+    },
+    "evaluation_note": "Metrics compare model flags with the injected synthetic labels on the held-out last 25% of weeks. They measure agreement with a synthetic generator, not clinical validity."
+  },
+  "features": [
+    "positive_cultures",
+    "alerts",
+    "surveillance_events",
+    "patient_days",
+    "central_line_days",
+    "rate_per_1000",
+    "roll_mean_4",
+    "roll_std_4",
+    "deviation_z",
+    "week_over_week_change",
+    "alerts_per_100_patient_days"
+  ]
+}

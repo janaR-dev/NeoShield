@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+
+# scikit-learn is not listed: this machine's Application Control policy blocks
+# one of its compiled extensions, so ai/iforest.py implements the same
+# Isolation Forest algorithm with NumPy. See ai/docs/MODEL.md.
